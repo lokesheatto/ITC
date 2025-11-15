@@ -39,6 +39,8 @@ console.log(process.env.REACT_APP_NAME);
 
         {/*<CounterApp/>*/}
 <Page/>
+
+
 {/*        <API/>*/}
 {/*<hr/>*/}
 {/*        <GetData/>*/}
@@ -48,7 +50,7 @@ console.log(process.env.REACT_APP_NAME);
 
 export default App;
 
-
+//git updated by CLI
 
 
 
