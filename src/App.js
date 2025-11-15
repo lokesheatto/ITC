@@ -1,25 +1,67 @@
 import logo from './logo.svg';
 import './App.css';
+import Contact from "./Contact";
+import {createContext} from "react";
+import CounterApp from "./Reducers/CounterApp";
+import Page from "./Redux/page";
+import API from "./API";
+import GetData from "./Axios/GetData";
+
+
+
+export const User =createContext();
 
 function App() {
+    const mobile = "+91 98765 43210"
+    const pin = "641 042"
+    const student = [
+        {
+            name:"Arockia",
+            email:"arockia.com",
+            department:"IT",
+            role:"Developer",
+        },
+        {
+            name:"sundar",
+            email:"sundar.com",
+            department:"IT",
+            role:"Tester",
+        }
+    ]
+console.log(process.env.REACT_APP_NAME);
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/*  <User.Provider value={student}>*/}
+      {/*<Contact />*/}
+      {/*  </User.Provider>*/}
+      {/*  <CounterApp/>*/}
+
+        {/*<CounterApp/>*/}
+<Page/>
+{/*        <API/>*/}
+{/*<hr/>*/}
+{/*        <GetData/>*/}
     </div>
   );
 }
 
 export default App;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
